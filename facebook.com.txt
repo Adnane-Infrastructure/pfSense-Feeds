@@ -41,3 +41,12 @@ www.linkedin.com
 
 pinterest.com
 www.pinterest.com
+youtube.com
+www.youtube.com
+m.youtube.com
+youtu.be
+youtubei.googleapis.com
+ytimg.com
+i.ytimg.com
+s.ytimg.com
+googlevideo.com
